@@ -1,10 +1,140 @@
-h1{
-    color: maroon;
+/* General Reset */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f8f9fa;
+  color: #333;
 }
 
-.post {
-    background-color: blanchedalmond;
+/* Container */
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
 }
-.user {
-    font-style: italic;
+
+/* Title */
+h1 {
+  text-align: center;
+  color: #b92b27;
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+}
+
+/* Post Cards */
+.post-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.post-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 5px 10px rgba(0,0,0,0.15);
+}
+
+.post-header {
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.username {
+  color: #2d6cdf;
+  font-size: 1rem;
+}
+
+.post-content {
+  font-size: 1.1rem;
+  margin: 10px 0;
+}
+
+/* Action buttons */
+.actions {
+  margin-top: 10px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 7px 15px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  margin-right: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+  border: none;
+}
+
+.btn.view {
+  background: #2d6cdf;
+  color: #fff;
+}
+
+.btn.edit {
+  background: #f0ad4e;
+  color: #fff;
+}
+
+.btn.delete {
+  background: #d9534f;
+  color: #fff;
+}
+
+.btn.new-post {
+  display: block;
+  text-align: center;
+  margin: 25px auto;
+  background: #28a745;
+  color: #fff;
+  width: fit-content;
+}
+
+/* Hover effects */
+.btn:hover {
+  opacity: 0.85;
+}
+
+
+/* Form Card */
+.form-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.08);
+  margin: 20px 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  font-weight: bold;
+  margin: 10px 0 5px;
+}
+
+form input, form textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+form input:focus, form textarea:focus {
+  border-color: #2d6cdf;
+  outline: none;
+  box-shadow: 0 0 4px rgba(45,108,223,0.3);
+}
+
+form button {
+  margin-top: 10px;
 }

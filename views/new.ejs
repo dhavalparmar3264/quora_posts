@@ -1,15 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Create a New Post</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create a New Post</title>
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-    <form method="post" action="/posts">
-        <input type="placeholder" name="username"/> <br/><br/>
-        <textarea placeholder="Write Your Post!" name="content"></textarea><br/>
-        <button>Submit Post</button>
-    </form>
+  <div class="container">
+    <h1>✍️ Create a New Post</h1>
+
+    <div class="form-card">
+      <form method="post" action="/posts">
+        <label>Username</label>
+        <input type="text" name="username" placeholder="Enter your username" required>
+
+        <label>Post Content</label>
+        <textarea placeholder="Write your post..." name="content" rows="5" required></textarea>
+
+        <button class="btn new-post">Submit Post</button>
+      </form>
+    </div>
+  </div>
 </body>
 </html>
